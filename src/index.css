@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #fff7ed 0, #fffaf4 40%, #fefcf7 100%);
+  color: #1f2933; /* deep gray for text */
+}
+
+#root {
+  min-height: 100vh;
+}
